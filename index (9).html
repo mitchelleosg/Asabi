@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lickers Kitchen</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 20px;
+      background-color: #fff8f0;
+      color: #333;
+    }
+
+    h1 {
+      text-align: center;
+      color: #d35400;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    .menu-section {
+      max-width: 700px;
+      margin: auto;
+      margin-bottom: 30px;
+      animation: slideIn 1s ease forwards;
+      opacity: 0;
+    }
+
+    h2 {
+      color: #e67e22;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 5px;
+    }
+
+    .item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 0;
+      border-bottom: 1px dashed #ccc;
+      transition: all 0.3s ease;
+      animation: fadeInUp 0.8s ease forwards;
+      opacity: 0;
+    }
+
+    .item:hover {
+      background-color: #fef5e7;
+    }
+
+    .item span {
+      flex: 1;
+    }
+
+    .item a {
+      @media (max-width: 600px) {
+      .item {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .item span {
+        margin-bottom: 5px;
+      }
+
+      .item button {
+        width: 100%;
+      }
+      text-decoration: none;
+    }
+
+    .item button {
+      background-color: #e67e22;
+      color: white;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 14px;
+      transition: background 0.3s ease;
+    }
+
+    .item button:hover {
+      background-color: #ca5c00;
+    }
+
+    .contact {
+      max-width: 700px;
+      margin: 40px auto;
+      text-align: center;
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #eee;
+    }
+
+    .contact h3 {
+      color: #d35400;
+    }
+
+    .contact p {
+      margin: 5px 0;
+    }
+
+    .map {
+      max-width: 700px;
+      margin: 20px auto;
+      text-align: center;
+    }
+
+    iframe {
+      width: 100%;
+      height: 250px;
+      border: none;
+      border-radius: 8px;
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.95); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes slideIn {
+      from { opacity: 0; transform: translateX(-30px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    /* Mobile Responsive */
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Mitra Delights Menu 🍽️</h1>
+
+  <div class="menu-section">
+    <h2>Main Dishes 🥘</h2>
+    <div class="item"><span>Jollof Rice with Chicken - ₦2,000</span><a href="https://wa.me/2348012345678?text=I%20want%20to%20order%20Jollof%20Rice%20with%20Chicken"><button>Order Now</button></a></div>
+    <div class="item"><span>Fried Rice & Grilled Turkey - ₦2,500</span><a href="https://wa.me/2348012345678?text=I%20want%20to%20order%20Fried%20Rice%20and%20Turkey"><button>Order Now</button></a></div>
+  </div>
+
+  <div class="menu-section">
+    <h2>Drinks 🥤</h2>
+    <div class="item"><span>Zobo - ₦500</span><a href="https://wa.me/2348012345678?text=I%20want%20to%20order%20Zobo"><button>Order Now</button></a></div>
+  </div>
+
+  <div class="contact">
+    <h3>📞 Contact Us</h3>
+    <p><strong>Phone:</strong> +234 913 571 58126</p>
+    <p><strong>WhatsApp:</strong> +234  913 571 58126</p>
+    <p><strong>Email:</strong> orders@mitradelights.com</p>
+    <p><strong>Instagram:</strong> @mitra_delights</p>
+
+    <h3>🕒 Opening Hours</h3>
+    <p>Monday – Saturday: 9:00 AM – 8:00 PM</p>
+    <p>Sunday: 12:00 PM – 6:00 PM</p>
+  </div>
+
+  <div class="map">
+    <h3>📍 We Deliver Within Osogbo & Environs</h3>
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3941.8785444167875!2d4.53396531423755!3d7.771657594383396!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x10478c7914f5b421%3A0x6a014fd94b209cd0!2sOsogbo%2C%20Nigeria!5e0!3m2!1sen!2sng!4v1600000000000" 
+      allowfullscreen="" loading="lazy">
+    </iframe>
+  </div>
+
+</body>
+</html>
